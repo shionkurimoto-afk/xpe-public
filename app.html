@@ -885,7 +885,7 @@ html[data-theme="light"] .bs-box{box-shadow:0 8px 24px rgba(40,60,100,.10)}
             <circle class="xc-fill" data-el="gaugeFill" cx="60" cy="60" r="50"
                     stroke="var(--green)" stroke-dasharray="314.16" stroke-dashoffset="314.16"></circle>
           </svg>
-          <div class="xc-gauge-label"><div class="xc-gauge-val" data-el="gaugeVal">1.55</div><div class="xc-gauge-unit" data-i18n="xcGaugeUnit">勝ち点期待値</div></div>
+          <div class="xc-gauge-label"><div class="xc-gauge-val" data-el="gaugeVal">1.21</div><div class="xc-gauge-unit" data-i18n="xcGaugeUnit">勝ち点期待値</div></div>
         </div>
         <div class="xc-delta-col">
           <span class="xc-winrate" data-el="winrate"></span>
@@ -910,8 +910,8 @@ html[data-theme="light"] .bs-box{box-shadow:0 8px 24px rgba(40,60,100,.10)}
     <div class="xpe-card small" data-xc="B">
       <div class="xc-label" id="xcLabelB">場面B — <b>ダメ押し点</b></div>
       <div class="xc-scoreboard">
-        <span class="xc-min" data-el="tag" data-i18n="xcMinB">89分</span>
-        <span class="xc-score"><span class="xc-digit" data-el="home">4</span><span>–</span><span class="xc-digit" data-el="away">0</span></span>
+        <span class="xc-min" data-el="tag" data-i18n="xcMinB">75分</span>
+        <span class="xc-score"><span class="xc-digit" data-el="home">2</span><span>–</span><span class="xc-digit" data-el="away">0</span></span>
       </div>
       <div class="xc-stage"><div class="xc-flash" data-el="flash" data-i18n="xcFlash">⚽ ゴール！</div></div>
       <div class="xc-gauge-row">
@@ -921,7 +921,7 @@ html[data-theme="light"] .bs-box{box-shadow:0 8px 24px rgba(40,60,100,.10)}
             <circle class="xc-fill" data-el="gaugeFill" cx="60" cy="60" r="50"
                     stroke="var(--muted)" stroke-dasharray="314.16" stroke-dashoffset="314.16"></circle>
           </svg>
-          <div class="xc-gauge-label"><div class="xc-gauge-val" data-el="gaugeVal">2.97</div><div class="xc-gauge-unit" data-i18n="xcGaugeUnit">勝ち点期待値</div></div>
+          <div class="xc-gauge-label"><div class="xc-gauge-val" data-el="gaugeVal">2.96</div><div class="xc-gauge-unit" data-i18n="xcGaugeUnit">勝ち点期待値</div></div>
         </div>
         <div class="xc-delta-col">
           <span class="xc-winrate" data-el="winrate"></span>
@@ -938,7 +938,7 @@ html[data-theme="light"] .bs-box{box-shadow:0 8px 24px rgba(40,60,100,.10)}
         </div>
       </div>
       <div class="xc-caption" data-el="caption" id="xcCaptionB">
-        すでに勝敗が決まった試合の1点は、ほとんど何も動かさない。
+        勝敗がほぼ決まった試合の1点は、ほとんど何も動かさない。
         <span class="xc-sublabel">チームの状況を<u>変化させない</u>ゴール</span>
       </div>
     </div>
@@ -957,13 +957,13 @@ html[data-theme="light"] .bs-box{box-shadow:0 8px 24px rgba(40,60,100,.10)}
 
   var xpeConfigs = {
     A: {
-      home: 1, away: 0, goalSide: 'home', before: 1.55, after: 2.51,
-      beforeProb: {win: 43, draw: 26, lose: 31}, afterProb: {win: 79, draw: 14, lose: 7},
+      home: 1, away: 0, goalSide: 'home', before: 1.21, after: 2.65,
+      beforeProb: {win: 18.7, draw: 64.5, lose: 16.8}, afterProb: {win: 83.2, draw: 14.9, lose: 1.9},
       deltaClass: 'big'
     },
     B: {
-      home: 5, away: 0, goalSide: 'home', before: 2.97, after: 2.99,
-      beforeProb: {win: 99, draw: 0.5, lose: 0.5}, afterProb: {win: 99.5, draw: 0.3, lose: 0.2},
+      home: 3, away: 0, goalSide: 'home', before: 2.96, after: 3.00,
+      beforeProb: {win: 98.1, draw: 1.8, lose: 0.1}, afterProb: {win: 99.9, draw: 0.1, lose: 0.0},
       deltaClass: 'small'
     }
   };
@@ -1291,40 +1291,40 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">合計xPE</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:45.7%"></div></div><span class="xcmp-viz-val">5.0122</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">上田</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">10.9656</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:41.2%"></div></div><span class="xcmp-viz-val">5.0835</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">上田</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">12.333</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / ゴール</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">0.716</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">上田</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:61.3%"></div></div><span class="xcmp-viz-val">0.4386</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">0.7262</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">上田</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:67.9%"></div></div><span class="xcmp-viz-val">0.4933</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / 90分</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">1.24269</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">上田</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:31.3%"></div></div><span class="xcmp-viz-val">0.38946</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">1.26037</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">上田</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:34.8%"></div></div><span class="xcmp-viz-val">0.43803</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">クラッチ数（≥0.80）</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:75%"></div></div><span class="xcmp-viz-val">3</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">上田</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">4</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:60%"></div></div><span class="xcmp-viz-val">3</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">上田</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">5</span></div>
     </div>
   </div>
   <p style="font-size:12px;color:var(--muted)">xPEランキングのデータに基づく（塩貝は移籍前のエールディヴィジでの出場分）。</p>
 
   <h2>何が読み取れるか</h2>
-  <p>上田は塩貝の3倍以上のゴール数（25G対7G）を、7倍近い出場時間（2,534分対363分）で記録しており、合計xPEも<span class="m-hl">上田が10.9656、塩貝が5.0122</span>と、上田が2倍以上で上回る。得点数・出場時間・合計xPEのすべてで上田が上回る、という素直な結果になっている。</p>
+  <p>上田は塩貝の3倍以上のゴール数（25G対7G）を、7倍近い出場時間（2,534分対363分）で記録しており、合計xPEも<span class="m-hl">上田が12.333、塩貝が5.0835</span>と、上田が2倍以上で上回る。得点数・出場時間・合計xPEのすべてで上田が上回る、という素直な結果になっている。</p>
   <p>ただし、これは母数（ゴール数・出場時間）の差がそのまま効いた結果でもある。合計xPEのような「積み上げ型」の指標は、出場機会が多い選手ほど自然と高くなりやすい。だからこそ、総量だけでなく出場時間あたりの効率も合わせて見る必要がある。</p>
 
   <h2>もう一つの見方 — 90分あたりで見ると評価が逆転する</h2>
-  <p>出場時間あたりの効率で見ると、構図は一変する。塩貝のxPE/90分は<span class="m-hl">1.24269</span>、上田は<span class="m-hl">0.38946</span>——塩貝のほうが3倍以上高い。xPE/ゴールでも塩貝（0.716）が上田（0.4386）を上回る。</p>
+  <p>出場時間あたりの効率で見ると、構図は一変する。塩貝のxPE/90分は<span class="m-hl">1.26037</span>、上田は<span class="m-hl">0.43803</span>——塩貝のほうが3倍近く高い。xPE/ゴールでも塩貝（0.7262）が上田（0.4933）を上回る。</p>
   <p>つまり、シーズンを通じた「総量」では上田が上回るが、ピッチに立った時間・決めたゴール1本あたりの「密度」では塩貝が一貫して上回っている。この2種類の指標は、しばしば逆の順位を示す。</p>
   <p>「80分時点で1点ビハインドの場面で途中投入するならどちらが適任か」という問いは、まさにこの効率面の指標が答えるべき問いであり、合計xPEでは答えられない。「シーズンを通じた総合的な貢献度」なら上田、「限られた出場時間でどれだけ密度高く決定的な仕事をするか」なら塩貝——問いの立て方によって答えが変わる。</p>
 
   <section class="lt-dejong">
   <h2>もう一段掘り下げる — ゴール毎の指標が見落とすもの</h2>
   <p>xPE/ゴールは「決めた1本あたりの重要度」を測る指標だが、大きな弱点がある。「その1本を決めるまでに、どれだけの機会（出場時間）を費やしたか」を無視している点だ。シーズンを通じて2,000分出場した末に決めた劇的な決勝点も、シーズン初出場からわずか15分で決めた劇的な決勝点も、xPE/ゴールとしては同じ「≒2.000」になりうる。しかし直感的には、圧倒的に少ない機会でその1本を決めた後者のほうが「クラッチ」と呼ぶにふさわしい。</p>
-  <p>この弱点は、ルーク・デヨング（Luuk de Jong, セビージャ 19/20シーズン）と塩貝を並べるとよく分かる。デヨングはこのシーズン、合計勝ち点期待値<span class="m-hl">6.2077</span>、xPE/ゴール<span class="m-hl">1.0346</span>を記録——単純比較では塩貝の0.716を上回り、"より高いクラッチ度"に見える。</p>
+  <p>この弱点は、ルーク・デヨング（Luuk de Jong, セビージャ 19/20シーズン）と塩貝を並べるとよく分かる。デヨングはこのシーズン、合計勝ち点期待値<span class="m-hl">6.2077</span>、xPE/ゴール<span class="m-hl">1.0346</span>を記録——単純比較では塩貝の0.7262を上回り、"より高いクラッチ度"に見える。</p>
   <div class="xcmp-viz xcmp-viz-full">
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">出場時間（分）</div>
@@ -1333,22 +1333,22 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">合計xPE</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:80.7%"></div></div><span class="xcmp-viz-val">5.0122</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:81.9%"></div></div><span class="xcmp-viz-val">5.0835</span></div>
       <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">L. デヨング</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">6.2077</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / ゴール</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:69.2%"></div></div><span class="xcmp-viz-val">0.716</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:70.2%"></div></div><span class="xcmp-viz-val">0.7262</span></div>
       <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">L. デヨング</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">1.0346</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / 90分</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">1.24269</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">L. デヨング</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:21.8%"></div></div><span class="xcmp-viz-val">0.2711</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">塩貝</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">1.26037</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">L. デヨング</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:21.5%"></div></div><span class="xcmp-viz-val">0.2711</span></div>
     </div>
   </div>
   <p style="font-size:12px;color:var(--muted)">デヨングの数値は同モデルによる過去シーズン分析（セビージャ, 19/20, La Liga）に基づく。</p>
-  <p>しかし出場時間を見ると話が変わる。デヨングはこの数値を2,061分かけて積み上げたのに対し、塩貝はわずか363分——デヨングの6分の1未満の出場時間である。90分あたりに換算すると、塩貝<span class="m-hl">1.24269</span>に対しデヨングは<span class="m-hl">0.2711</span>。約4.6倍の差がつき、xPE/ゴールで見えていた順位は完全に逆転する。</p>
+  <p>しかし出場時間を見ると話が変わる。デヨングはこの数値を2,061分かけて積み上げたのに対し、塩貝はわずか363分——デヨングの6分の1未満の出場時間である。90分あたりに換算すると、塩貝<span class="m-hl">1.26037</span>に対しデヨングは<span class="m-hl">0.2711</span>。約4.6倍の差がつき、xPE/ゴールで見えていた順位は完全に逆転する。</p>
   <p>つまり、xPE/ゴールだけを見ると「機会に恵まれなかった選手」が過小評価され、逆に「長く出場して複数の決定的ゴールを積み上げた選手」の"密度"の低さが見えにくくなる。90分あたりの指標に切り替えることで初めて、限られた出場時間の中でどれだけ勝敗を動かしたかという、より公平な比較が可能になる。</p>
   </section>
 
@@ -1375,40 +1375,40 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">Total xPE</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:45.7%"></div></div><span class="xcmp-viz-val">5.0122</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Ueda</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">10.9656</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:41.2%"></div></div><span class="xcmp-viz-val">5.0835</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Ueda</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">12.333</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / Goal</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">0.716</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Ueda</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:61.3%"></div></div><span class="xcmp-viz-val">0.4386</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">0.7262</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Ueda</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:67.9%"></div></div><span class="xcmp-viz-val">0.4933</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / 90</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">1.24269</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Ueda</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:31.3%"></div></div><span class="xcmp-viz-val">0.38946</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">1.26037</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Ueda</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:34.8%"></div></div><span class="xcmp-viz-val">0.43803</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">Clutch goals (≥0.80)</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:75%"></div></div><span class="xcmp-viz-val">3</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Ueda</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">4</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:60%"></div></div><span class="xcmp-viz-val">3</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name">Ueda</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">5</span></div>
     </div>
   </div>
   <p style="font-size:12px;color:var(--muted)">Based on xPE Rankings data (Shiogai's figures cover his Eredivisie spell before transferring).</p>
 
   <h2>What the totals show</h2>
-  <p>Ueda scored more than three times as many goals as Shiogai (25G vs 7G) across nearly seven times the minutes (2,534' vs 363'), and his total xPE is also higher: <span class="m-hl">10.9656 for Ueda vs 5.0122 for Shiogai</span> — more than double. Ueda leads on goals, minutes and total xPE across the board.</p>
+  <p>Ueda scored more than three times as many goals as Shiogai (25G vs 7G) across nearly seven times the minutes (2,534' vs 363'), and his total xPE is also higher: <span class="m-hl">12.333 for Ueda vs 5.0835 for Shiogai</span> — more than double. Ueda leads on goals, minutes and total xPE across the board.</p>
   <p>But this is partly just the sample size (goals, minutes) doing the work. "Additive" metrics like total xPE naturally climb for players who get more chances to play. That's exactly why the total needs to be read alongside a per-minute efficiency measure.</p>
 
   <h2>A different picture — per 90 minutes, the ranking flips</h2>
-  <p>Looked at per minute played, the picture reverses completely. Shiogai's xPE/90 is <span class="m-hl">1.24269</span>, Ueda's is <span class="m-hl">0.38946</span> — Shiogai's rate is more than three times higher. Shiogai also leads on xPE/goal (0.716 vs 0.4386).</p>
+  <p>Looked at per minute played, the picture reverses completely. Shiogai's xPE/90 is <span class="m-hl">1.26037</span>, Ueda's is <span class="m-hl">0.43803</span> — Shiogai's rate is nearly three times higher. Shiogai also leads on xPE/goal (0.7262 vs 0.4933).</p>
   <p>In other words: over a full season, Ueda comes out ahead on "volume", but Shiogai is consistently ahead on "density" — value produced per minute on the pitch, per goal scored. These two kinds of metric often disagree.</p>
   <p>"Who would you bring on at the 80th minute, one goal down?" is exactly the question the efficiency metrics answer, and total xPE can't. For "overall contribution across the season," it's Ueda; for "how much decisive value per minute of playing time," it's Shiogai — the answer depends on which question you're asking.</p>
 
   <section class="lt-dejong">
   <h2>One layer deeper — what the per-goal metric misses</h2>
   <p>xPE per goal measures how much a single goal was worth, but it has a real blind spot: it ignores how much playing time it took to produce that goal. A decisive late winner scored after 2,000 minutes across a season and the same kind of winner scored 15 minutes into a player's season debut can both show a per-goal value of roughly ≈2.000 — yet intuitively, the latter has a far stronger claim to being called clutch, since it took a fraction of the opportunity to deliver.</p>
-  <p>This blind spot shows up clearly when Shiogai is set against Luuk de Jong's 2019/20 season (Sevilla, La Liga). That season, de Jong posted a total xPE of <span class="m-hl">6.2077</span> and a per-goal value of <span class="m-hl">1.0346</span> — on a simple per-goal basis, that's actually higher than Shiogai's 0.716, making de Jong appear to rate higher on clutch performance.</p>
+  <p>This blind spot shows up clearly when Shiogai is set against Luuk de Jong's 2019/20 season (Sevilla, La Liga). That season, de Jong posted a total xPE of <span class="m-hl">6.2077</span> and a per-goal value of <span class="m-hl">1.0346</span> — on a simple per-goal basis, that's actually higher than Shiogai's 0.7262, making de Jong appear to rate higher on clutch performance.</p>
   <div class="xcmp-viz xcmp-viz-full">
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">Minutes played</div>
@@ -1417,22 +1417,22 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">Total xPE</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:80.7%"></div></div><span class="xcmp-viz-val">5.0122</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:81.9%"></div></div><span class="xcmp-viz-val">5.0835</span></div>
       <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">L. de Jong</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">6.2077</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / Goal</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:69.2%"></div></div><span class="xcmp-viz-val">0.716</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:70.2%"></div></div><span class="xcmp-viz-val">0.7262</span></div>
       <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">L. de Jong</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:100%"></div></div><span class="xcmp-viz-val">1.0346</span></div>
     </div>
     <div class="xcmp-viz-row">
       <div class="xcmp-viz-lbl">xPE / 90</div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">1.24269</span></div>
-      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">L. de Jong</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:21.8%"></div></div><span class="xcmp-viz-val">0.2711</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">Shiogai</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill a" style="width:100%"></div></div><span class="xcmp-viz-val">1.26037</span></div>
+      <div class="xcmp-viz-bar"><span class="xcmp-viz-name wide">L. de Jong</span><div class="xcmp-viz-track"><div class="xcmp-viz-fill b" style="width:21.5%"></div></div><span class="xcmp-viz-val">0.2711</span></div>
     </div>
   </div>
   <p style="font-size:12px;color:var(--muted)">De Jong's figures are from a past-season analysis using the same model (Sevilla, 19/20, La Liga).</p>
-  <p>But minutes tell a different story. De Jong needed 2,061 minutes to build that total; Shiogai needed just 363 — under a sixth of the playing time. Converted to a per-90 basis, Shiogai's <span class="m-hl">1.24269</span> dwarfs de Jong's <span class="m-hl">0.2711</span>, a roughly 4.6x gap, and the ranking seen in xPE/goal flips completely.</p>
+  <p>But minutes tell a different story. De Jong needed 2,061 minutes to build that total; Shiogai needed just 363 — under a sixth of the playing time. Converted to a per-90 basis, Shiogai's <span class="m-hl">1.26037</span> dwarfs de Jong's <span class="m-hl">0.2711</span>, a roughly 4.6x gap, and the ranking seen in xPE/goal flips completely.</p>
   <p>In short, per-goal alone can undersell a player who simply wasn't given many chances, while masking just how "dense" a heavily-used player's decisive contributions really are. Only once minutes enter the picture — via per-90 — does the comparison become fair.</p>
   </section>
 
@@ -1502,11 +1502,11 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
       meta: 'vs Tottenham 25/26 · @Tottenham Hotspur Stadium · GW20',
       home: 'Tottenham', away: 'Sunderland', xpFor: 'Sunderland',
       teams: [['Tottenham', '1.421', '1.211'], ['Sunderland', '1.053', '0.947']],
-      before: { label: {ja:'80分 1-0', en:"80' 1-0"}, win: 90.7, draw: 8.8, lose: 0.5, xp: 0.1027 },
-      after:  { label: {ja:'80分 1-1（ゴール後）', en:"80' 1-1 (after goal)"}, win: 11.4, draw: 79.4, lose: 9.3, xp: 1.0716 },
-      min: "80'", scoreBefore: '1-0', scoreAfter: '1-1', xpe: '+0.9689', tone: 'big',
-      desc: {ja:'80分時点、Sunderlandの勝ち点期待値はわずか0.103。Brobbeyの同点弾で引き分け確率が8.8%→79.4%へ跳ね上がり、xPは1.0716に。1本のゴールが+0.9689ポイント分の期待値を動かした。',
-             en:"At the 80th minute, Sunderland's expected points were just 0.103. Brobbey's equaliser sent the draw probability from 8.8% to 79.4%, lifting xP to 1.0716. A single goal moved +0.9689 points of expected value."}
+      before: { label: {ja:'80分 1-0', en:"80' 1-0"}, win: 91.6, draw: 8.0, lose: 0.4, xp: 0.0924 },
+      after:  { label: {ja:'80分 1-1（ゴール後）', en:"80' 1-1 (after goal)"}, win: 11.5, draw: 80.0, lose: 8.4, xp: 1.0528 },
+      min: "80'", scoreBefore: '1-0', scoreAfter: '1-1', xpe: '+0.9604', tone: 'big',
+      desc: {ja:'80分時点、Sunderlandの勝ち点期待値はわずか0.092。Brobbeyの同点弾で引き分け確率が8.0%→80.0%へ跳ね上がり、xPは1.0528に。1本のゴールが+0.9604ポイント分の期待値を動かした。',
+             en:"At the 80th minute, Sunderland's expected points were just 0.092. Brobbey's equaliser sent the draw probability from 8.0% to 80.0%, lifting xP to 1.0528. A single goal moved +0.9604 points of expected value."}
     },
     {
       num: '②', title: {ja:'土壇場の決勝点', en:'The stoppage-time winner'}, player: 'Harvey Barnes',
@@ -1904,7 +1904,7 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
   </ul>
 
   <div class="m-credit">
-    <strong>Expected Points Gained</strong> — Shion Kurimoto
+    <strong>Expected Points Earned</strong> — Shion Kurimoto
   </div>
   </div><!--/pane0-->
 
@@ -1991,7 +1991,7 @@ document.getElementById('exTabs').addEventListener('click', function (e) {
   </ul>
 
   <div class="m-credit">
-    <strong>Expected Points Gained</strong> — Shion Kurimoto
+    <strong>Expected Points Earned</strong> — Shion Kurimoto
   </div>
   </div><!--/pane0-->
 
@@ -2022,7 +2022,7 @@ document.addEventListener('click', function (e) {
       <button class="go-page" data-page="method" data-i18n="navMethod2">メソッド</button>
       <button class="go-page" data-page="about" data-i18n="navAbout">About</button>
     </div>
-    <div class="ft-credit" data-i18n="ftCredit">Expected Points Gained — Shion Kurimoto</div>
+    <div class="ft-credit" data-i18n="ftCredit">Expected Points Earned — Shion Kurimoto</div>
   </div>
 </footer>
 
@@ -2104,10 +2104,10 @@ const T={
   ctaDash:'ランキングを見る',ctaMethod:'メソッドを読む',ctaExamples:'具体例を見る',navExamples:'具体例',
   heroSub1:'格上相手の試合終盤にチームを救う決勝点、それと格下相手のダメ押し点。同じ「1G」だとしても、チームにもたらす価値はまるで違います。しかし、シーズンを終えてチーム得点ランキングを見た時、それら2つのゴールはどちらも「1G」としてしか換算されません。リーグ戦におけるゴールの価値は一律ではない。',
   heroSub2:'xPEは、ゴールの価値はそれを決めるシチュエーションに大きく左右されるという前提に立ち、「1G」の価値を再評価します。',
-  xcSectionLabel:'具体例',xcReplayBtn:'▶ もう一度再生',xcMinA:'75分',xcMinB:'89分',xcFlash:'⚽ ゴール！',xcGaugeUnit:'勝ち点期待値',
+  xcSectionLabel:'具体例',xcReplayBtn:'▶ もう一度再生',xcMinA:'75分',xcMinB:'75分',xcFlash:'⚽ ゴール！',xcGaugeUnit:'勝ち点期待値',
   xcLabelAHtml:'場面A — <b>先制点</b>',xcLabelBHtml:'場面B — <b>ダメ押し点</b>',
   xcCaptionAHtml:'0-0の均衡を破るゴールは、勝ち点期待値を大きく押し上げる。<span class="xc-sublabel">チームの状況を<u>変化させる</u>ゴール</span>',
-  xcCaptionBHtml:'すでに勝敗が決まった試合の1点は、ほとんど何も動かさない。<span class="xc-sublabel">チームの状況を<u>変化させない</u>ゴール</span>',
+  xcCaptionBHtml:'勝敗がほぼ決まった試合の1点は、ほとんど何も動かさない。<span class="xc-sublabel">チームの状況を<u>変化させない</u>ゴール</span>',
   xpeSynthHtml:'同じ「1G」でも、<b>試合の文脈</b>によって価値はまるで異なる。<br>xPEは、その違いを<b>勝ち点</b>という共通のものさしで測ります。',
   xcWinratePrefix:'勝率 ',
   hsScorers2:'得点者',hsGoals2:'ゴール',hstLeagues:'対応リーグ',
@@ -2118,7 +2118,7 @@ const T={
   fcGo:'開く →',fcGo2:'開く →',fcGo3:'開く →',fcGo4:'開く →',
   navHome2:'ホーム',navDash2:'xPEランキング',navMethod2:'メソッド',
   ftTag:'ゴールの勝ち点期待値 (xPE) で「クラッチ」を定量化する分析プラットフォーム',
-  ftCredit:'Expected Points Gained — Shion Kurimoto',
+  ftCredit:'Expected Points Earned — Shion Kurimoto',
   tabRank:'ランキング',tabCmp:'比較',tabDetail:'選手詳細',
   searchPh:'選手名で検索…',sortLbl:'並び替え:',allLeagues:'全リーグ',seasonLbl:'シーズン:',leagueLbl:'リーグ:',
   exBadge:'⚽ 具体例',exH1Html:'<span>具体例</span> — 実際のゴールと長期データで見る<span class="h-em">xPE</span>',
@@ -2195,10 +2195,10 @@ const T={
   ctaDash:'View Ranking',ctaMethod:'Read method',ctaExamples:'View examples',navExamples:'Examples',
   heroSub1:'A late winner that rescues a team against a stronger opponent, and an insurance goal that extends an already-settled lead against a weaker one. Even the same "1 goal" carries very different value for the team. But once the season ends and you look at the goalscoring charts, both goals count as just "1G" — a league goal\'s value is not uniform.',
   heroSub2:'xPE starts from the premise that a goal\'s value depends heavily on the situation that produced it, and re-evaluates the worth of that "1 goal."',
-  xcSectionLabel:'Example',xcReplayBtn:'▶ Play Again',xcMinA:"75'",xcMinB:"89'",xcFlash:'⚽ Goal!',xcGaugeUnit:'Expected Points',
+  xcSectionLabel:'Example',xcReplayBtn:'▶ Play Again',xcMinA:"75'",xcMinB:"75'",xcFlash:'⚽ Goal!',xcGaugeUnit:'Expected Points',
   xcLabelAHtml:'Scene A — <b>The opener</b>',xcLabelBHtml:'Scene B — <b>The extender</b>',
   xcCaptionAHtml:"A goal that breaks a 0-0 deadlock lifts expected points sharply.<span class=\"xc-sublabel\">A goal that <u>changes</u> the state of the match</span>",
-  xcCaptionBHtml:"A goal in an already-decided match moves almost nothing.<span class=\"xc-sublabel\">A goal that <u>doesn't change</u> the state of the match</span>",
+  xcCaptionBHtml:"A goal in a match that is all but decided moves almost nothing.<span class=\"xc-sublabel\">A goal that <u>doesn't change</u> the state of the match</span>",
   xpeSynthHtml:'Even the same "1G" carries markedly different value depending on <b>match context</b>.<br>xPE measures that difference on the common scale of <b>expected points</b>.',
   xcWinratePrefix:'Win ',
   hsScorers2:'Scorers',hsGoals2:'Goals',hstLeagues:'Leagues covered',
@@ -2209,7 +2209,7 @@ const T={
   fcGo:'Open →',fcGo2:'Open →',fcGo3:'Open →',fcGo4:'Open →',
   navHome2:'Home',navDash2:'xPE Dashboard',navMethod2:'Method',
   ftTag:'An analytics platform that quantifies clutch performance through Expected Points Earned per goal.',
-  ftCredit:'Expected Points Gained — Shion Kurimoto',
+  ftCredit:'Expected Points Earned — Shion Kurimoto',
   tabRank:'Rankings',tabCmp:'Compare',tabDetail:'Player Detail',
   searchPh:'Search players…',sortLbl:'Sort by:',allLeagues:'All Leagues',seasonLbl:'Season:',leagueLbl:'League:',
   exBadge:'⚽ Concrete Examples',exH1Html:'<span>Concrete Examples</span> — <span class="h-em">xPE</span> through real goals and season-long data',
